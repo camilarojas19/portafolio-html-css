@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --color-primario:black;
+    --color-secundario: #e5344f;
+    --color-terciario: #22d4fd;
+
+    --fuente-monserrat: 'Montserrat', sans-serif;
+    --fuente-krona: 'Krona One', sans-serif;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+body{
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.header{
+padding: 2% 0% 0% 15%;
+}
+
+.header_menu{
+display: flex;
+gap: 80px;
+}
+
+.header_menu_link{
+    font-family: var(--fuente-monserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-terciario);
+    text-decoration: none;
+}
+
+.titulo-destacado{
+     color: #911919;
+}
+.subtitulo-blanco{
+     color: #080101;
+}
+
+.presentacion{
+    display: flex;
+    align-items: center;
+    padding: 6% 15%;
+    justify-content: space-between;
+    gap: 82px;
+}
+
+.presentaacion__contenido{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.presentaacion__contenido__titulo {
+    font-size: 2.25rem;
+     font-family: var(--fuente-krona);
+}
+
+.presentaacion__contenido__texto {
+    font-family: var(--fuente-monserrat);
+    font-size: 25px;
+}
+
+.presentacion_enlaces{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.presentacion_enlace_subtitulos{
+    font-family: var(--fuente-krona);
+    font-size: 1.5rem;
+    font-weight: 400; /* Funciona para especificar el peso o grueso de la letra. */
+}
+
+.presentacion_enlaces_link{
+    width: 50%;
+    text-align: center;
+    padding: 21.5px 0px;
+    border-radius: 8px;
+    font-family: var(--fuente-monserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #f6f6f6;
+    border: 2px solid var(--color-terciario); /* sirve para arreglar el cuadrado*/
+    display: flex;
+    justify-content: center; /* para justificar dos elementos*/
+    gap: 10px; /* sirve para agregar un espacio entre 2 elementos*/
+}
+
+.presentacion_enlaces_link:hover {
+
+background-color: #272727; /* el hover sirve para mostrar la sombra cuando le pone el mouse encima*/
+}
+
+.presentacion_imagen{
+    width: 50%;
+}
+
+.footer{
+    background-color: var(--color-terciario);
+    padding: 24px; /* el espacio este los elementos de arriba que hacen parte del cuerpo de la pagina y el footer*/
+    color: #080000;
+    text-align: center;
+    font-family: var(--fuente-monserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+@media (max-width: 1200px ){
+
+.header{
+    padding: 10%;
+}
+
+.header_menu{
+    justify-content: center;
+}
+
+.presentacion{
+    flex-direction: column-reverse;
+    padding: 5%;
+    }
+
+.presentaacion__contenido{
+    width: auto;
+}
+
+}
